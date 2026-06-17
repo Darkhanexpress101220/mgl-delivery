@@ -3,40 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MGL Express Delivery</title>
+<title>Дархан Бараа Хүргэлт</title>
 
 <style>
-body{
-font-family:Arial,sans-serif;
+*{
 margin:0;
 padding:0;
-background:#f4f4f4;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
 }
 
 header{
 background:#007bff;
 color:white;
-padding:30px;
+padding:60px 20px;
 text-align:center;
 }
 
-section{
-padding:20px;
-margin:20px;
+header h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.btn{
+display:inline-block;
 background:white;
+color:#007bff;
+padding:12px 25px;
+margin-top:20px;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+section{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+.card{
+background:white;
+padding:25px;
 border-radius:10px;
+margin-bottom:20px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
 }
 
 h2{
 color:#007bff;
+margin-bottom:15px;
 }
 
-button{
-background:#007bff;
+footer{
+background:#222;
 color:white;
-border:none;
-padding:10px 20px;
-border-radius:5px;
+text-align:center;
+padding:20px;
 }
 </style>
 </head>
@@ -44,31 +71,44 @@ border-radius:5px;
 <body>
 
 <header>
-<h1>MGL Express Delivery</h1>
-<p>Хурдан, найдвартай хүргэлтийн үйлчилгээ</p>
+<h1>Дархан Бараа Хүргэлт</h1>
+<p>Дархан-Сэлэнгэ аймагт хурдан, найдвартай хүргэлтийн үйлчилгээ</p>
+
+<a class="btn" href="tel:99685666">
+📞 Одоо залгах
+</a>
 </header>
 
 <section>
-<h2>Бидний үйлчилгээ</h2>
+
+<div class="card">
+<h2>Манай үйлчилгээ</h2>
 <ul>
-<li>Хоол хүргэлт</li>
-<li>Бараа хүргэлт</li>
+<li>Бараа бүтээгдэхүүн хүргэлт</li>
+<li>Хоол хүнс хүргэлт</li>
 <li>Бичиг баримт хүргэлт</li>
+<li>Захиалгат хүргэлт</li>
 </ul>
-</section>
+</div>
 
-<section>
+<div class="card">
 <h2>Үнэ тариф</h2>
-<p>5 км хүртэл: 5,000₮</p>
-<p>5-10 км: 8,000₮</p>
-<p>10 км+: Тохиролцоно</p>
+<p>Хот доторх хүргэлт - Тохиролцоно</p>
+<p>Орон нутаг - Зайнаас хамаарна</p>
+</div>
+
+<div class="card">
+<h2>Холбоо барих</h2>
+<p>📞 Утас: 99685666</p>
+<p>👤 Facebook: Д.Цэрэндорж</p>
+<p>📍 Байршил: Дархан-Сэлэнгэ</p>
+</div>
+
 </section>
 
-<section>
-<h2>Холбоо барих</h2>
-<p>Утас: 9999-9999</p>
-<p>Facebook: MGL Express Delivery</p>
-</section>
+<footer>
+© 2026 Дархан Бараа Хүргэлт
+</footer>
 
 </body>
 </html>
